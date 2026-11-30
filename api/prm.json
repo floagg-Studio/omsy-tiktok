@@ -1,0 +1,11 @@
+{
+  "v1/connect": {
+    "method": "POST"
+  },
+  "v1/callback": {
+    "method": "GET"
+  },
+  "v1/videos": {
+    "method": "POST"
+  }
+}
